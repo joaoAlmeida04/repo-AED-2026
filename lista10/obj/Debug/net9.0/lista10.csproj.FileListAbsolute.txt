@@ -1,0 +1,14 @@
+C:\AED2026\lista10\bin\Debug\net9.0\lista10.exe
+C:\AED2026\lista10\bin\Debug\net9.0\lista10.deps.json
+C:\AED2026\lista10\bin\Debug\net9.0\lista10.runtimeconfig.json
+C:\AED2026\lista10\bin\Debug\net9.0\lista10.dll
+C:\AED2026\lista10\bin\Debug\net9.0\lista10.pdb
+C:\AED2026\lista10\obj\Debug\net9.0\lista10.GeneratedMSBuildEditorConfig.editorconfig
+C:\AED2026\lista10\obj\Debug\net9.0\lista10.AssemblyInfoInputs.cache
+C:\AED2026\lista10\obj\Debug\net9.0\lista10.AssemblyInfo.cs
+C:\AED2026\lista10\obj\Debug\net9.0\lista10.csproj.CoreCompileInputs.cache
+C:\AED2026\lista10\obj\Debug\net9.0\lista10.dll
+C:\AED2026\lista10\obj\Debug\net9.0\refint\lista10.dll
+C:\AED2026\lista10\obj\Debug\net9.0\lista10.pdb
+C:\AED2026\lista10\obj\Debug\net9.0\lista10.genruntimeconfig.cache
+C:\AED2026\lista10\obj\Debug\net9.0\ref\lista10.dll

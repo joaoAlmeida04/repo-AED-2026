@@ -1,0 +1,14 @@
+C:\AED2026\lista07\revisaoClaude\ListaCircular\bin\Debug\net9.0\ListaCircular.exe
+C:\AED2026\lista07\revisaoClaude\ListaCircular\bin\Debug\net9.0\ListaCircular.deps.json
+C:\AED2026\lista07\revisaoClaude\ListaCircular\bin\Debug\net9.0\ListaCircular.runtimeconfig.json
+C:\AED2026\lista07\revisaoClaude\ListaCircular\bin\Debug\net9.0\ListaCircular.dll
+C:\AED2026\lista07\revisaoClaude\ListaCircular\bin\Debug\net9.0\ListaCircular.pdb
+C:\AED2026\lista07\revisaoClaude\ListaCircular\obj\Debug\net9.0\ListaCircular.GeneratedMSBuildEditorConfig.editorconfig
+C:\AED2026\lista07\revisaoClaude\ListaCircular\obj\Debug\net9.0\ListaCircular.AssemblyInfoInputs.cache
+C:\AED2026\lista07\revisaoClaude\ListaCircular\obj\Debug\net9.0\ListaCircular.AssemblyInfo.cs
+C:\AED2026\lista07\revisaoClaude\ListaCircular\obj\Debug\net9.0\ListaCircular.csproj.CoreCompileInputs.cache
+C:\AED2026\lista07\revisaoClaude\ListaCircular\obj\Debug\net9.0\ListaCircular.dll
+C:\AED2026\lista07\revisaoClaude\ListaCircular\obj\Debug\net9.0\refint\ListaCircular.dll
+C:\AED2026\lista07\revisaoClaude\ListaCircular\obj\Debug\net9.0\ListaCircular.pdb
+C:\AED2026\lista07\revisaoClaude\ListaCircular\obj\Debug\net9.0\ListaCircular.genruntimeconfig.cache
+C:\AED2026\lista07\revisaoClaude\ListaCircular\obj\Debug\net9.0\ref\ListaCircular.dll

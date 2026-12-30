@@ -1,0 +1,14 @@
+C:\AED2026\lista05\exec07\bin\Debug\net9.0\exec07.exe
+C:\AED2026\lista05\exec07\bin\Debug\net9.0\exec07.deps.json
+C:\AED2026\lista05\exec07\bin\Debug\net9.0\exec07.runtimeconfig.json
+C:\AED2026\lista05\exec07\bin\Debug\net9.0\exec07.dll
+C:\AED2026\lista05\exec07\bin\Debug\net9.0\exec07.pdb
+C:\AED2026\lista05\exec07\obj\Debug\net9.0\exec07.GeneratedMSBuildEditorConfig.editorconfig
+C:\AED2026\lista05\exec07\obj\Debug\net9.0\exec07.AssemblyInfoInputs.cache
+C:\AED2026\lista05\exec07\obj\Debug\net9.0\exec07.AssemblyInfo.cs
+C:\AED2026\lista05\exec07\obj\Debug\net9.0\exec07.csproj.CoreCompileInputs.cache
+C:\AED2026\lista05\exec07\obj\Debug\net9.0\exec07.dll
+C:\AED2026\lista05\exec07\obj\Debug\net9.0\refint\exec07.dll
+C:\AED2026\lista05\exec07\obj\Debug\net9.0\exec07.pdb
+C:\AED2026\lista05\exec07\obj\Debug\net9.0\exec07.genruntimeconfig.cache
+C:\AED2026\lista05\exec07\obj\Debug\net9.0\ref\exec07.dll

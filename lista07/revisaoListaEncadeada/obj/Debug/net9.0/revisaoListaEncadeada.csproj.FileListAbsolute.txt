@@ -1,0 +1,14 @@
+C:\AED2026\lista07\revisaoListaEncadeada\bin\Debug\net9.0\revisaoListaEncadeada.exe
+C:\AED2026\lista07\revisaoListaEncadeada\bin\Debug\net9.0\revisaoListaEncadeada.deps.json
+C:\AED2026\lista07\revisaoListaEncadeada\bin\Debug\net9.0\revisaoListaEncadeada.runtimeconfig.json
+C:\AED2026\lista07\revisaoListaEncadeada\bin\Debug\net9.0\revisaoListaEncadeada.dll
+C:\AED2026\lista07\revisaoListaEncadeada\bin\Debug\net9.0\revisaoListaEncadeada.pdb
+C:\AED2026\lista07\revisaoListaEncadeada\obj\Debug\net9.0\revisaoListaEncadeada.GeneratedMSBuildEditorConfig.editorconfig
+C:\AED2026\lista07\revisaoListaEncadeada\obj\Debug\net9.0\revisaoListaEncadeada.AssemblyInfoInputs.cache
+C:\AED2026\lista07\revisaoListaEncadeada\obj\Debug\net9.0\revisaoListaEncadeada.AssemblyInfo.cs
+C:\AED2026\lista07\revisaoListaEncadeada\obj\Debug\net9.0\revisaoListaEncadeada.csproj.CoreCompileInputs.cache
+C:\AED2026\lista07\revisaoListaEncadeada\obj\Debug\net9.0\revisaoListaEncadeada.dll
+C:\AED2026\lista07\revisaoListaEncadeada\obj\Debug\net9.0\refint\revisaoListaEncadeada.dll
+C:\AED2026\lista07\revisaoListaEncadeada\obj\Debug\net9.0\revisaoListaEncadeada.pdb
+C:\AED2026\lista07\revisaoListaEncadeada\obj\Debug\net9.0\revisaoListaEncadeada.genruntimeconfig.cache
+C:\AED2026\lista07\revisaoListaEncadeada\obj\Debug\net9.0\ref\revisaoListaEncadeada.dll

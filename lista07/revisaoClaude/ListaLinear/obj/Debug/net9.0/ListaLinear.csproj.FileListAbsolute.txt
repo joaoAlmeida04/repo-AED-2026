@@ -1,0 +1,14 @@
+C:\AED2026\lista07\revisaoClaude\ListaLinear\bin\Debug\net9.0\ListaLinear.exe
+C:\AED2026\lista07\revisaoClaude\ListaLinear\bin\Debug\net9.0\ListaLinear.deps.json
+C:\AED2026\lista07\revisaoClaude\ListaLinear\bin\Debug\net9.0\ListaLinear.runtimeconfig.json
+C:\AED2026\lista07\revisaoClaude\ListaLinear\bin\Debug\net9.0\ListaLinear.dll
+C:\AED2026\lista07\revisaoClaude\ListaLinear\bin\Debug\net9.0\ListaLinear.pdb
+C:\AED2026\lista07\revisaoClaude\ListaLinear\obj\Debug\net9.0\ListaLinear.GeneratedMSBuildEditorConfig.editorconfig
+C:\AED2026\lista07\revisaoClaude\ListaLinear\obj\Debug\net9.0\ListaLinear.AssemblyInfoInputs.cache
+C:\AED2026\lista07\revisaoClaude\ListaLinear\obj\Debug\net9.0\ListaLinear.AssemblyInfo.cs
+C:\AED2026\lista07\revisaoClaude\ListaLinear\obj\Debug\net9.0\ListaLinear.csproj.CoreCompileInputs.cache
+C:\AED2026\lista07\revisaoClaude\ListaLinear\obj\Debug\net9.0\ListaLinear.dll
+C:\AED2026\lista07\revisaoClaude\ListaLinear\obj\Debug\net9.0\refint\ListaLinear.dll
+C:\AED2026\lista07\revisaoClaude\ListaLinear\obj\Debug\net9.0\ListaLinear.pdb
+C:\AED2026\lista07\revisaoClaude\ListaLinear\obj\Debug\net9.0\ListaLinear.genruntimeconfig.cache
+C:\AED2026\lista07\revisaoClaude\ListaLinear\obj\Debug\net9.0\ref\ListaLinear.dll

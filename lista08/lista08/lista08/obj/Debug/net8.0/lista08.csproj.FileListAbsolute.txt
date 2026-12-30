@@ -1,0 +1,14 @@
+C:\AED2026\lista08\lista08\lista08\bin\Debug\net8.0\lista08.exe
+C:\AED2026\lista08\lista08\lista08\bin\Debug\net8.0\lista08.deps.json
+C:\AED2026\lista08\lista08\lista08\bin\Debug\net8.0\lista08.runtimeconfig.json
+C:\AED2026\lista08\lista08\lista08\bin\Debug\net8.0\lista08.dll
+C:\AED2026\lista08\lista08\lista08\bin\Debug\net8.0\lista08.pdb
+C:\AED2026\lista08\lista08\lista08\obj\Debug\net8.0\lista08.GeneratedMSBuildEditorConfig.editorconfig
+C:\AED2026\lista08\lista08\lista08\obj\Debug\net8.0\lista08.AssemblyInfoInputs.cache
+C:\AED2026\lista08\lista08\lista08\obj\Debug\net8.0\lista08.AssemblyInfo.cs
+C:\AED2026\lista08\lista08\lista08\obj\Debug\net8.0\lista08.csproj.CoreCompileInputs.cache
+C:\AED2026\lista08\lista08\lista08\obj\Debug\net8.0\lista08.dll
+C:\AED2026\lista08\lista08\lista08\obj\Debug\net8.0\refint\lista08.dll
+C:\AED2026\lista08\lista08\lista08\obj\Debug\net8.0\lista08.pdb
+C:\AED2026\lista08\lista08\lista08\obj\Debug\net8.0\lista08.genruntimeconfig.cache
+C:\AED2026\lista08\lista08\lista08\obj\Debug\net8.0\ref\lista08.dll

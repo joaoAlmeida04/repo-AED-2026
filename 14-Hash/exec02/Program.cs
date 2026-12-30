@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Runtime.CompilerServices;
 
 namespace exec02
 {
@@ -6,55 +7,60 @@ namespace exec02
     {
         static void Main(string[] args)
         {
-            // Tabela principal com 7 posições e área de reserva com 3 posições
-            Hash tabelaHash = new Hash(areaReserva: 3, tamanhoTabela: 7);
+            /// Cria uma tabela de tamanho 5 com 3 espaços na área de reserva
+            Hash tabelaHash = new Hash(areaReserva: 3, tamanhoTabela: 5);
+            int opcao = -1;
 
-            Console.WriteLine("=== 1. INSERÇÃO ===");
-            // 10 % 7 = 3 (vai para índice 3)
-            // 17 % 7 = 3 (colisão -> vai para reserva, índice 7)
-            // 24 % 7 = 3 (colisão -> vai para reserva, índice 8)
-            // 14 % 7 = 0 (vai para índice 0)
-            // 5  % 7 = 5 (vai para índice 5)
-            int[] valores = { 10, 17, 24, 14, 5 };
-
-            foreach (int v in valores)
+            while (opcao != 0)
             {
-                tabelaHash.Insercao(v);
-                Console.WriteLine($"Inserido: {v} (Hash: {tabelaHash.CalcHash(v)})");
-            }
+                Console.WriteLine("\n--- MENU TABELA HASH ---");
+                Console.WriteLine("1 - Inserir elemento");
+                Console.WriteLine("2 - Remover elemento");
+                Console.WriteLine("3 - Verificar estado da tabela");
+                Console.WriteLine("0 - Sair");
+                Console.Write("Escolha uma opção: ");
 
-            ImprimirTabela(tabelaHash);
+                if (!int.TryParse(Console.ReadLine(), out opcao))
+                {
+                    Console.WriteLine("Opção inválida! Digite um número.");
+                    continue;
+                }
 
-            Console.WriteLine("\n=== 2. PESQUISA ===");
-            Console.WriteLine($"Posição do 10 (principal): {tabelaHash.Pesquisar(10)}");
-            Console.WriteLine($"Posição do 24 (reserva):   {tabelaHash.Pesquisar(24)}");
-            Console.WriteLine($"Posição do 99 (inexistente): {tabelaHash.Pesquisar(99)}");
+                try
+                {
+                    switch (opcao)
+                    {
+                        case 1:
+                            Console.Write("Digite o número inteiro positivo para inserir: ");
+                            int valInserir = int.Parse(Console.ReadLine());
+                            tabelaHash.Insercao(valInserir);
+                            Console.WriteLine($"Elemento {valInserir} inserido!");
+                            break;
 
-            Console.WriteLine("\n=== 3. REMOÇÃO NA ÁREA PRINCIPAL (COM COLISÃO NA RESERVA) ===");
-            // Remove o 10 (índice 3). O 17 (que estava na reserva) deve assumir o índice 3
-            int removido1 = tabelaHash.Remocao(10);
-            Console.WriteLine($"Removido: {removido1}");
-            ImprimirTabela(tabelaHash);
+                        case 2:
+                            Console.Write("Digite o número para remover: ");
+                            int valRemover = int.Parse(Console.ReadLine());
+                            tabelaHash.Remocao(valRemover);
+                            Console.WriteLine($"Elemento {valRemover} removido!");
+                            break;
 
-            // Garante que o 24 (que ainda está na reserva) continua sendo encontrado
-            Console.WriteLine($"Pesquisando 24 após remoção do 10 -> Posição: {tabelaHash.Pesquisar(24)}");
+                        case 3:
+                            ImprimirTabela(tabelaHash);
+                            break;
 
-            Console.WriteLine("\n=== 4. REMOÇÃO NA ÁREA DE RESERVA ===");
-            int removido2 = tabelaHash.Remocao(24);
-            Console.WriteLine($"Removido: {removido2}");
-            ImprimirTabela(tabelaHash);
+                        case 0:
+                            Console.WriteLine("Encerrando...");
+                            break;
 
-            Console.WriteLine("\n=== 5. TESTE DE EXCEÇÃO (RESERVA CHEIA) ===");
-            try
-            {
-                tabelaHash.Insercao(31); // 31 % 7 = 3 (reserva 1)
-                tabelaHash.Insercao(38); // 38 % 7 = 3 (reserva 2)
-                tabelaHash.Insercao(45); // 45 % 7 = 3 (reserva 3)
-                tabelaHash.Insercao(52); // Deve estourar a reserva
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine($"Exceção capturada com sucesso: {ex.Message}");
+                        default:
+                            Console.WriteLine("Opção inexistente.");
+                            break;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"[Aviso]: {ex.Message}");
+                }
             }
 
             static void ImprimirTabela(Hash h)
@@ -73,42 +79,28 @@ namespace exec02
         {
             public const int NULO = -1;
             public int[] tabela;
-            public int areaReserva;
             public int tamanhoTabela;
-            public int numeroDeReservas;
 
-            public Hash(int areaReserva, int tamanhoTabela)
+            public Hash(int tamanhoTabela)
             {
-                this.areaReserva = areaReserva;
                 this.tamanhoTabela = tamanhoTabela;
-                tabela = new int[tamanhoTabela + areaReserva];
+                tabela = new int[tamanhoTabela];
                 for (int i = 0; i < tabela.Length; i++)
                 {
                     tabela[i] = NULO; // Preencher com -1 para indicar que está vazio
                 }
-                numeroDeReservas = 0;
             }
 
             public void Insercao(int x)
             {
-                int i = CalcHash(x);
-                if (x < 0) // Evitar inserção de número negativo
+                int h = CalcHash(x);
+                if (tabela[h] == NULO)
                 {
-                    throw new Exception("Erro: número negativo!");
-                }
-                else if (tabela[i] == NULO) // Significa que está vazio
-                {
-                    tabela[i] = x;
-                }
-                else if (numeroDeReservas < areaReserva) // Inserir na reserva
-                {
-                    tabela[tamanhoTabela + numeroDeReservas] = x;
-                    numeroDeReservas++;
-                }
-                else // Não tem espaço
-                {
-                    throw new Exception("Erro: tabela e reserva cheias!");
-                }
+                    tabela[h] = x;
+                }else if()
+                //verifica se ja tem algum numero na posicao dele
+                //se sim ReHash e tenta inserir novamente
+                //Se nao so insere
             }
 
             public int Pesquisar(int x)
@@ -134,68 +126,17 @@ namespace exec02
 
             public int Remocao(int x)
             {
-                int pos = Pesquisar(x);
-
-                if (pos == NULO)
-                {
-                    throw new Exception("Erro: elemento não encontrado!");
-                }
-
-                int removido = tabela[pos];
-
-                // Caso 1: O elemento está na área de reserva
-                if (pos >= tamanhoTabela)
-                {
-                    RemoverDaReserva(pos);
-                }
-                // Caso 2: O elemento está na área principal
-                else
-                {
-                    int posSubstituto = NULO;
-
-                    // Procura na reserva o primeiro elemento com o mesmo hash
-                    for (int i = 0; i < numeroDeReservas; i++)
-                    {
-                        if (CalcHash(tabela[tamanhoTabela + i]) == pos)
-                        {
-                            posSubstituto = tamanhoTabela + i;
-                            break;
-                        }
-                    }
-
-                    if (posSubstituto != NULO)
-                    {
-                        // Traz o substituto da reserva para a área principal
-                        tabela[pos] = tabela[posSubstituto];
-                        RemoverDaReserva(posSubstituto);
-                    }
-                    else
-                    {
-                        // Nenhuma colisão na reserva para este índice, pode esvaziar
-                        tabela[pos] = NULO;
-                    }
-                }
-
-                return removido;
-            }
-
-            // Método auxiliar para remover da reserva e deslocar os elementos seguintes para não deixar buracos
-            private void RemoverDaReserva(int posReserva)
-            {
-                int fimReserva = tamanhoTabela + numeroDeReservas - 1;
-
-                for (int i = posReserva; i < fimReserva; i++)
-                {
-                    tabela[i] = tabela[i + 1];
-                }
-
-                tabela[fimReserva] = NULO;
-                numeroDeReservas--;
+               
             }
 
             public int CalcHash(int x)
             {
                 return x % tamanhoTabela;
+            }
+
+            public int Rehash(int x)
+            {
+                return ++x % tamanhoTabela;
             }
         }
     }
